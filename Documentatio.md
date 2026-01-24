@@ -17,7 +17,7 @@ After staging commit the changes using the command:
 Change the content to be as shown below.
 
 ```#!/bin/bash
-
+cd 
 echo "Hello, $1"
 ```
 
