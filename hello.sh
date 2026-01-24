@@ -1,5 +1,7 @@
 #!/bin/bash
 
-### Default is "World"
+# Default is World
+# Author: Jim Weirich email: jimweirich@gmail
 name=${1:-"World"}
+
 echo "Hello, $name"
